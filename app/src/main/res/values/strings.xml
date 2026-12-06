@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Koneksi Database</string>
+    <string name="jeniskelamin">JenisKelamin</string>
+    <string name="alamat">Alamat</string>
+    <string name="textview">TextView</string>
+    <string name="tanggallahir">TanggalLahir</string>
+    <string name="nama">Nama</string>
+    <string name="nomor">Nomor</string>
+    <string name="back">Back</string>
+    <string name="simpan">Simpan</string>
+    <string name="update">Update</string>
+    <string name="buat_biodata_baru">Buat Biodata Baru</string>
+</resources>
